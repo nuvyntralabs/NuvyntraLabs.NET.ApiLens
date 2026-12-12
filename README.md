@@ -7,7 +7,7 @@ Developer-first runtime diagnostics for ASP.NET Core. ApiLens answers why a requ
 **Author:** [Niladri Prasad Padhy](https://github.com/NiladriPadhy)  
 **License:** MIT  
 **Version:** 0.1.0  
-**Target:** `net10.0`
+**Target:** `net11.0`
 
 `ApiLens` here is the Nuvyntra package prefix `NuvyntraLabs.NET.ApiLens`. It is not [endjin/ApiLens](https://github.com/endjin/ApiLens), the XML documentation search tool.
 
@@ -69,4 +69,4 @@ dotnet run --project samples/ApiLens.Sample
 
 SignalR, gRPC, and Blazor circuits. Work that leaves the request (`Channel`, Hangfire, a background queue) is not attributed. Per-middleware names and JSON serialization time are omitted: ASP.NET Core does not expose them as reliable spans. DNS / connect / TLS splits are omitted unless a later HTTP package can read them from `SocketsHttpHandler` without guessing.
 
-Publishing is pipeline-only. Do not `dotnet nuget push` from a local clone. CI packs `net10.0` and pushes nupkg and snupkg to nuget.org (`NUGET_KEY_NET`) and GitHub Packages.
+Publishing is pipeline-only. Do not `dotnet nuget push` from a local clone. CI packs `net11.0` and pushes nupkg and snupkg to nuget.org (`NUGET_KEY_NET`) and GitHub Packages.

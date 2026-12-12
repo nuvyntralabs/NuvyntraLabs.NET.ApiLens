@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <RootNamespace>NuvyntraLabs.NET.ApiLens.UI</RootNamespace>
     <Description>Embedded development dashboard page for NuvyntraLabs.NET.ApiLens.</Description>
     <PackageTags>diagnostics;apilens;nuvyntra</PackageTags>

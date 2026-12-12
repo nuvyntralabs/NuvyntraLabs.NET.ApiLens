@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <RootNamespace>NuvyntraLabs.NET.ApiLens.AspNetCore</RootNamespace>
     <Description>ASP.NET Core request timing and the development-only ApiLens dashboard for MVC and minimal APIs.</Description>
     <PackageTags>aspnetcore;diagnostics;apilens;nuvyntra</PackageTags>

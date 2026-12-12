@@ -3,7 +3,7 @@
 ApiLens is the first NETEssentials product. It explains why an ASP.NET Core request was slow or failed.
 
 - Package prefix: `NuvyntraLabs.NET.ApiLens.*`
-- TFM: `net10.0`
+- TFM: `net11.0`
 - Core has no ASP.NET reference. EF and HTTP reference core only. `AddApiLens()` / `UseApiLens()` live on the ASP.NET Core package.
 - Collection is `System.Diagnostics` (EF `DiagnosticListener`, HTTP `ActivityListener`). Do not add an OpenTelemetry dependency in this version.
 - Explain percentages are wall-clock shares from `TimelineAttributor`. Do not sum inclusive durations into the total.
